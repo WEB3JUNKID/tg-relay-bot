@@ -1,0 +1,10 @@
+{
+  "name": "tg-relay-gramjs",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "telegram": "^2.26.0",
+    "input": "^1.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
