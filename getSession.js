@@ -2,10 +2,10 @@ import { TelegramClient } from "telegram";
 import { StringSession } from "telegram/sessions/index.js";
 import input from "input";
 
-const apiId = 32276547;           // your API_ID from my.telegram.org
-const apiHash = "22f0a76993d389fc841db7a1f7027826"; // your API_HASH from my.telegram.org
+const apiId = 32276547;        // your API_ID
+const apiHash = "22f0a76993d389fc841db7a1f7027826"; // your API_HASH
 
-const stringSession = new StringSession(""); // empty for first login
+const stringSession = new StringSession("");
 
 const client = new TelegramClient(stringSession, apiId, apiHash, {
   connectionRetries: 5,
@@ -21,5 +21,5 @@ const client = new TelegramClient(stringSession, apiId, apiHash, {
 
   console.log("Login successful!");
   console.log("Copy this session string exactly — this is what you need:");
-  console.log(client.session.save()); // <-- THIS is your session string
+  console.log(client.session.save());
 })();
